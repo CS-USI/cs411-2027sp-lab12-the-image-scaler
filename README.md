@@ -1,6 +1,6 @@
 # CS411 Spring 2027 · Lab 12: The Image Scaler
 
-Starter template: https://github.com/cwillpinto/cs411-spring2027-lab12-the-image-scaler
+Starter template: https://github.com/CS-USI/cs411-2027sp-lab12-the-image-scaler
 
 Read the included handout. Complete `handle` in `handler.py`. The supplied `InMemoryStore` models an atomic conditional object write; the public tests check validation, PNG dimensions, and duplicate delivery.
 
@@ -21,7 +21,7 @@ If Blackboard links a template repository, choose **Use this template**, create 
 For a direct clone, first create an empty repository under your account. Replace the placeholders below with the starter link supplied in Blackboard and your own empty repository URL:
 
 ```sh
-git clone https://github.com/cwillpinto/cs411-spring2027-lab12-the-image-scaler
+git clone https://github.com/CS-USI/cs411-2027sp-lab12-the-image-scaler
 cd <cloned-directory>
 git remote rename origin upstream
 git remote add origin <your-empty-repository-url>
