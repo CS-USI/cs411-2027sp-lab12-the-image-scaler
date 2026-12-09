@@ -28,8 +28,8 @@ Implement an event-driven image-scaling function. Measure cold and warm invocati
 Implement the event contract.
 
 - Complete `handle(event, store)` in `handler.py`. Require nonempty `event_id` and `source_path`, and integer width/height in the range 1–1024. Reject invalid events with `ValueError`.
-- Open the supplied source image, resize to the requested dimensions, and encode PNG bytes. Return key, duplicate flag, width, height, handler time, and storage time as described in the function docstring.
-- Choose a deterministic key from the stable event ID and requested dimensions. Use the supplied atomic `store.put_if_absent` so delivering the same event twice creates one logical output. Explain the assumption that one event ID refers to one logical request.
+- Open the included source image, resize to the requested dimensions, and encode PNG bytes. Return key, duplicate flag, width, height, handler time, and storage time as described in the function docstring.
+- Choose a deterministic key from the stable event ID and requested dimensions. Use the included atomic `store.put_if_absent` so delivering the same event twice creates one logical output. Explain the assumption that one event ID refers to one logical request.
 
 ## Part B Timing (35 points)
 
@@ -44,7 +44,7 @@ Measure distinct invocation paths.
 Deliver the same event twice.
 
 - In `Lab12_Analysis.md` or PDF, show the two public-test deliveries with the same event ID, output key, duplicate flag, and final store count of one.
-- Explain why the conditional write is atomic in the supplied store and how a real object store would need an equivalent conditional operation.
+- Explain why the conditional write is atomic in the included store and how a real object store would need an equivalent conditional operation.
 - Recommend one suitable image-processing workload and one cold-start mitigation, using the timing evidence rather than a generic claim.
 
 ## Verification

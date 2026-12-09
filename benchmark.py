@@ -1,4 +1,4 @@
-"""Local FaaS proxy: module import once, then six same-input invocations."""
+# Local FaaS proxy: module import once, then six same-input invocations.
 import importlib
 from pathlib import Path
 from time import perf_counter
